@@ -1,0 +1,5 @@
+{
+  "name": "Kuvanparannus AI",
+  "description": "Sovellus ammattimaisten valokuvien, erityisesti teollisuusympäristöistä otettujen, siistimiseen ja parantamiseen. Käyttäjät voivat ladata kuvan, poistaa tai siistiä taustan ja antaa mukautettuja ohjeita tekoälypohjaista muokkausta varten.",
+  "requestFramePermissions": []
+}
